@@ -16,6 +16,6 @@ Jaemin Yoo, Yejun Soun, Yong-chan Park, and U Kang
 * 提出了用于股价预测的DTML模型，加入了对股票之间动态相关性的学习。
 * DTML模型由“对于每只股票的价格使用的Time-axis attention”，“将每只股票价格分别与总体市场趋势进行Context aggregation”和“用transformer进行的Data-axis attention”三个模块组成，预测股票价格上涨或者下跌。
 * 在6个数据集上进行实验：
-> 获得了高于其他模型的ACC和MCC；
-> 在模拟投资中获得了更高更稳定的收益
-> 证实了其可以对于不同股票价格的相关性进行动态学习。
+* * 获得了高于其他模型的ACC和MCC；
+* * 在模拟投资中获得了更高更稳定的收益；
+* * 证实了其可以对于不同股票价格的相关性进行动态学习。
