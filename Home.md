@@ -19,3 +19,15 @@ _Jaemin Yoo, Yejun Soun, Yong-chan Park, and U Kang_
   * 获得了高于其他模型的ACC和MCC；
   * 在模拟投资中获得了更高更稳定的收益；
   * 证实了其可以对于不同股票价格的相关性进行动态学习。
+
+## 2021-10-28
+**Exposure density and neighborhood disparities in COVID-19 infection risk**
+
+_Boyeong Hong , Bartosz J. Bonczak , Arpit Gupta , Lorna E. Thorpe ,  Constantine E. Kontokosta_
+* 收集了从2020年2月至2020年4月全纽约市个人移动设备定位信息，提出了exposure density——限定时间空间并划定空间类型的人口活动密度——用于分析“社交距离”政策在不同社区的影响程度。
+* 分析发现曼哈顿地区和布鲁克林地区的人口活动在政策之后有减少，皇后区和斯塔顿岛人口活动增加，但集中于居民区。
+* 将纽约市按社区划分进行分析，按特征划分为五个group：
+  * group1和group2中人口迁移多，且居民普遍可以居家办公，exposure density下降最多，是最不容易感染新冠的group；
+  * group4中居民人口迁移少，收入最低，普遍从事体力工作，是最易感染新冠的group；
+  * group5的居民在政策颁布之后人口活动反而更加频繁，多数为中等收入、拥有房产的中老年人，是第二容易感染新冠的group.
+* 拟合exposure density和确诊病例数、死亡率、新冠阳性检测率、致死率的关系，发现exposure density和前三者都有正相关关系。
