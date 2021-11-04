@@ -32,7 +32,7 @@ _Boyeong Hong , Bartosz J. Bonczak , Arpit Gupta , Lorna E. Thorpe ,  Constantin
   * group5的居民在政策颁布之后人口活动反而更加频繁，多数为中等收入、拥有房产的中老年人，是第二容易感染新冠的group.
 * 拟合exposure density和确诊病例数、死亡率、新冠阳性检测率、致死率的关系，发现exposure density和前三者都有正相关关系。
 
-## 2021-11-4
+## 2021-11-04
 **Can The Crowd Identify Misinformation Objectively? The Effects of Judgment Scale and Assessor’s Background**
 
 _Kevin Roitero, Michael Soprano, Shaoyang Fan, Damiano Spina, Stefano Mizzaro and Gianluca Demartini_
