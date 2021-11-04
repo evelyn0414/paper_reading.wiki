@@ -36,6 +36,7 @@ _Boyeong Hong , Bartosz J. Bonczak , Arpit Gupta , Lorna E. Thorpe ,  Constantin
 **Can The Crowd Identify Misinformation Objectively? The Effects of Judgment Scale and Assessor’s Background**
 
 _Kevin Roitero, Michael Soprano, Shaoyang Fan, Damiano Spina, Stefano Mizzaro and Gianluca Demartini_
+
 _ACM SIGIR 2020_
 
 * 提出问题：
