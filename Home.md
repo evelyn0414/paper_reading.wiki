@@ -31,3 +31,25 @@ _Boyeong Hong , Bartosz J. Bonczak , Arpit Gupta , Lorna E. Thorpe ,  Constantin
   * group4中居民人口迁移少，收入最低，普遍从事体力工作，是最易感染新冠的group；
   * group5的居民在政策颁布之后人口活动反而更加频繁，多数为中等收入、拥有房产的中老年人，是第二容易感染新冠的group.
 * 拟合exposure density和确诊病例数、死亡率、新冠阳性检测率、致死率的关系，发现exposure density和前三者都有正相关关系。
+
+2021-11-4
+**Can The Crowd Identify Misinformation Objectively? The Effects of Judgment Scale and Assessor’s Background**
+
+_Kevin Roitero, Michael Soprano, Shaoyang Fan, Damiano Spina, Stefano Mizzaro and Gianluca Demartini_
+_ACM SIGIR 2020_
+
+* 提出问题：
+  * RQ1: 是否能够通过大众来给信息标注真实程度？这个效果是否与真实程度分级有关？
+  * RQ2: 大众标注和专家标注的结果是否具有一致性？不同分级之间的标注结果是否具有一致性？
+  * RQ3: 哪些网站是大众标注时的证据来源？
+  * RQ4: 个人背景（政治、经济、年龄等）是否会对辨别能力产生影响？
+* 设计实验：
+  * 数据集： `Politifact` 和 `ABC` 两个关于政治言论的数据集，有专家标注每条言论的真实程度。
+  * 从中均匀从每个标签（真实程度）中抽出20条言论，通过问卷的形式让每条言论被大众来标注真实程度；总共有三种问卷，其中的真实程度分级分别为3、6、100（分数越低，信息越虚假）。每一条言论要分别在3个分级中被10个不同的人标注。同时，标注者需给出支持自己答案的参考链接。
+  * 同时，问卷中有关于个人背景和认知能力的调查问题。
+* 结果分析：
+  * 用每条言论的10个评分的平均分来作为该言论的得分；参与调查的人共有约 600 人，且有一定的背景多样性
+  * RQ1 answer: 在PolitiFact中，如果把专家标注的言论（原来有6级）聚合为 01 23 45 三类，则大众评审的平均分有较高的精确度
+  * RQ2 answer: 大众评审和专家评审之间有一定的一致性，但是大众评审对6级中，0级和1级的区分程度较差；大众评审之间，无论是同一分级内还是不同分级之间的评分一致性较差（也就是说，言论的得分分布并不集中）
+  * RQ3 answer: Wikipedia 和 Youtube 是大众评审最常用的证据来源，并且他们倾向于点入搜索引擎返回的前 5 个链接
+  * RQ4 answer: 认知测试得分更高、有自由观点的人、不希望在美国南边建立边境墙的人，有更好的辨别能力
