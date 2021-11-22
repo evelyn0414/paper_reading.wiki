@@ -54,3 +54,15 @@ _ACM SIGIR 2020_
   * RQ2 answer: 大众评审和专家评审之间有一定的一致性，但是大众评审对6级中，0级和1级的区分程度较差；大众评审之间，无论是同一分级内还是不同分级之间的评分一致性较差（也就是说，言论的得分分布并不集中）
   * RQ3 answer: Wikipedia 和 Youtube 是大众评审最常用的证据来源，并且他们倾向于点入搜索引擎返回的前 5 个链接
   * RQ4 answer: 认知测试得分更高、有自由观点的人、不希望在美国南边建立边境墙的人，有更好的辨别能力
+
+## 2021-11-20
+** Gotta Catch’Em All: Using Honeypots to Catch Adversarial Attacks on Neural Networks**
+
+_Shawn Shan, Emily Wenger, Bolun Wang, Bo Li, Haitao Zheng, Ben Y. Zhao_
+* 对于对抗攻击，不同于一般的防御方法隐藏或者修补弱点，反其道而行之，提出了新颖的honeypot/trapdoor的思想，把攻击者引到一个故意添加的更明显的弱点上去。
+* 具体方法：
+  * 训练：对于要保护的标签yt，随机选择一些其他标签的图片数据，加上特定的一个小的扰动（trapdoor trigger），标签设置为yt一起进行训练
+  * 可以多个标签同时保护，也可以对一个标签有多个trapdoor trigger来加强
+  * 检测：攻击者生成的样本会和trapdoor trigger有很高的相似度（有证明），计算cos相似度大于阈值就识别为攻击进行报警
+* 针对目前的各种攻击，在多个任务上进行了实验，证明在对模型分类准确度影响不大的情况下，可以有效检测出攻击
+* 针对几种可能的adaptive attack方法，分析说明它们不能有效地攻击这个模型
