@@ -56,7 +56,7 @@ _ACM SIGIR 2020_
   * RQ4 answer: 认知测试得分更高、有自由观点的人、不希望在美国南边建立边境墙的人，有更好的辨别能力
 
 ## 2021-11-20
-** Gotta Catch’Em All: Using Honeypots to Catch Adversarial Attacks on Neural Networks**
+**Gotta Catch’Em All: Using Honeypots to Catch Adversarial Attacks on Neural Networks**
 
 _Shawn Shan, Emily Wenger, Bolun Wang, Bo Li, Haitao Zheng, Ben Y. Zhao_
 * 对于对抗攻击，不同于一般的防御方法隐藏或者修补弱点，反其道而行之，提出了新颖的honeypot/trapdoor的思想，把攻击者引到一个故意添加的更明显的弱点上去。
