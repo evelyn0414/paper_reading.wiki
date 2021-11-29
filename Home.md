@@ -66,3 +66,13 @@ _Shawn Shan, Emily Wenger, Bolun Wang, Bo Li, Haitao Zheng, Ben Y. Zhao_
   * 检测：攻击者生成的样本会和trapdoor trigger有很高的相似度（有证明），计算cos相似度大于阈值就识别为攻击进行报警
 * 针对目前的各种攻击，在多个任务上进行了实验，证明在对模型分类准确度影响不大的情况下，可以有效检测出攻击
 * 针对几种可能的adaptive attack方法，分析说明它们不能有效地攻击这个模型
+
+## 2021-11-29
+**A Difficulty-Aware Framework for Churn Prediction and Intervention in Games**
+
+_Jiayu Li, Hongyu Lu, Chenyang Wang, Weizhi Ma, Min Zhang, Xiangyu Zhao, Wei Qi, Yiqun Liu1, Shaoping Ma_
+* 提出了基于游戏难度（perceived difficulty）的关于弃游的预测和干预模型
+* 由于每个用户对难度的标准不同提出了personalized perceived difficulty(PPD)，由于难度对用户体验会随时间发生变化提出了dynamic difficulty influence(DDI)
+* 利用上述两个concept做出预测和干预模型，并应用到两个dataset中：
+  * offline dataset为已知数据集，有两个月的历史纪录，用于预测训练，发现PPD和DDI对预测结果有很大影响，且DDI对于长期数据的预测结果影响更大
+  * online dataset是实时数据集，用于intervention，测试发现模型对于降低用户弃游率和提高用户参与度有很大作用
