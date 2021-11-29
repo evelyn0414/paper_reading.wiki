@@ -56,7 +56,7 @@ _ACM SIGIR 2020_
   * RQ4 answer: 认知测试得分更高、有自由观点的人、不希望在美国南边建立边境墙的人，有更好的辨别能力
 
 ## 2021-11-11
-** INPREM: An Interpretable and Trustworthy Predictive Model for Healthcare **
+**INPREM: An Interpretable and Trustworthy Predictive Model for Healthcare**
 
 _Xianli Zhang, Buyue Qian, Shilei Cao, Yang Li, Hang Chen, Yefeng Zheng, Ian Davidson_
 * 提出了用于得到具有可解释性、置信度高的健康预测模型INPREM
