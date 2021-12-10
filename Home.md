@@ -86,3 +86,15 @@ _Jiayu Li, Hongyu Lu, Chenyang Wang, Weizhi Ma, Min Zhang, Xiangyu Zhao, Wei Qi,
 * 利用上述两个concept做出预测和干预模型，并应用到两个dataset中：
   * offline dataset为已知数据集，有两个月的历史纪录，用于预测训练，发现PPD和DDI对预测结果有很大影响，且DDI对于长期数据的预测结果影响更大
   * online dataset是实时数据集，用于intervention，测试发现模型对于降低用户弃游率和提高用户参与度有很大作用
+
+## 2021-12-4
+**Dynamic Social Media Monitoring for Fast-Evolving Online Discussions**
+
+_Maya Srikanth, Anqi Liu, Nicholas Adams-Cohen, Jian Cao, R. Michael Alvarez, Anima Anandkumar_
+* 设计并实现了一种新颖的动态关键词搜索方法，用于跟踪和监控快速发展的在线讨论。
+  * 最终设计使用词嵌入模型来从预测时间序列模型中发现相关的关键词和指标，以帮助在关键词更新中做出决策。
+  * 允许半自动和全自动数据收集。
+  * 缩小了传统的静态关键词搜索方法与社交媒体中高度动态的数据源之间的差距。
+* 该系统建立在现代数据收集、存储和可视化工具之上。
+* 根据从#MeToo运动中收集的数据模拟了这个模型框架的应用，并分析了一个涵盖最近总统就职典礼的实际用例，结果显示了这个框架中依赖于频率和词嵌入信息的部分的有效性。
+* 未来工作将集中在时间序列预测建模上，更严格地测试不同时间序列方法的有效性，包括传统的线性时间序列模型（如ARIMA）和深度学习预测模型（如LSTM）。
