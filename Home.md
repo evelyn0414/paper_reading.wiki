@@ -98,3 +98,13 @@ _Maya Srikanth, Anqi Liu, Nicholas Adams-Cohen, Jian Cao, R. Michael Alvarez, An
 * 该系统建立在现代数据收集、存储和可视化工具之上。
 * 根据从#MeToo运动中收集的数据模拟了这个模型框架的应用，并分析了一个涵盖最近总统就职典礼的实际用例，结果显示了这个框架中依赖于频率和词嵌入信息的部分的有效性。
 * 未来工作将集中在时间序列预测建模上，更严格地测试不同时间序列方法的有效性，包括传统的线性时间序列模型（如ARIMA）和深度学习预测模型（如LSTM）。
+
+## 2021-12-11
+**GAG: Global Attributed Graph Neural Network for Streaming Session-based Recommendation**
+
+_Ruihong Qiu, Hongzhi Yin, Zi Huang, Tong Chen_
+* 设计一个动态流更新的图神经网络模型(GAG)，用于推荐系统。
+  * 将一段时间内（session）的用户点击 item（如某件商品） 构成一张图(Graph, G)，与用户个人信息（Global Attribute, GA）一起输入神经网络中，对下次推荐做预测。
+* 使用基于Wasserstein的水库模型，按照Wasserstein距离大小（简单地讲就是每次预测和实际点击之间的距离），距离越大（hard session），被放入水库的概率越大。每次新（new session）的流到来时，从水库和新的sessions中选取一定数量的数据再次输入模型做参数更新。这就实现了动态更新，既能够捕捉以前的、未训练好的数据，也能够加入新的数据。
+* 实验表明，本模型相比于以往的 SOTA 模型，能够达到更好的 `Recall@k` 和 `MRR@k` 指标，并且发现用户个人信息对于每个 item 的嵌入向量更新，对于结果有更大好处。
+* 实验表明，水库模型中的 hard session 和 new session 都对模型的更新、后续的预测有效果，说明这个水库模型中的数据是 informative 的。
