@@ -108,3 +108,14 @@ _Ruihong Qiu, Hongzhi Yin, Zi Huang, Tong Chen_
 * 使用基于Wasserstein的水库模型，按照Wasserstein距离大小（简单地讲就是每次预测和实际点击之间的距离），距离越大（hard session），被放入水库的概率越大。每次新（new session）的流到来时，从水库和新的sessions中选取一定数量的数据再次输入模型做参数更新。这就实现了动态更新，既能够捕捉以前的、未训练好的数据，也能够加入新的数据。
 * 实验表明，本模型相比于以往的 SOTA 模型，能够达到更好的 `Recall@k` 和 `MRR@k` 指标，并且发现用户个人信息对于每个 item 的嵌入向量更新，对于结果有更大好处。
 * 实验表明，水库模型中的 hard session 和 new session 都对模型的更新、后续的预测有效果，说明这个水库模型中的数据是 informative 的。
+
+## 2021-12-18
+**Towards Personalized and Semantic Retrieval: An End-to-End Solution for E-commerce Search via Embedding Learning**
+
+_Han Zhang, Songlin Wang, Kang Zhang, Zhiling Tang, Yunjiang Jiang, Yun Xiao, Weipeng Yan, Wen-Yun Yang_
+* 提出了 DPSR：深度个性化和语义检索，以解决领先的工业规模电子商务搜索引擎中的检索语义相关但与查询词不完全匹配的项目，以及针对同一搜索查询检索对不同用户更加个性化的项目。 
+  * 开发了一种具有双塔架构的新型神经网络模型、查询塔的multi-head设计、基于注意力的损失函数、负采样方法、高效的训练算法和人工监督数据
+* 进行了嵌入可视化、离线评估和在线 AB 测试，以表明该检索系统可以帮助找到语义相关的项目并显着改善用户的在线搜索体验，结果表明：
+  * DPSR可以在消除歧义、语意匹配（包括纠错），比所有基线模型在准确度上的评分都要好
+  * 加入用户个性化信息（用户性别、购买力、浏览记录等），在检索准确率上有明显进步
+  * DPSR的离线索引构建和在线最近邻搜索的效率极高，大幅度降低了延迟，提高了吞吐量
