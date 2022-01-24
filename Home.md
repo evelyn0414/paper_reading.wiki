@@ -119,3 +119,9 @@ _Han Zhang, Songlin Wang, Kang Zhang, Zhiling Tang, Yunjiang Jiang, Yun Xiao, We
   * DPSR可以在消除歧义、语意匹配（包括纠错），比所有基线模型在准确度上的评分都要好
   * 加入用户个性化信息（用户性别、购买力、浏览记录等），在检索准确率上有明显进步
   * DPSR的离线索引构建和在线最近邻搜索的效率极高，大幅度降低了延迟，提高了吞吐量
+
+## 2022-01-24
+**Modeling Dwell Time Engagement on Visual Multimedia**
+
+_Hemank Lamba, Neil Shah_
+* 建模多媒体内容的engagement
