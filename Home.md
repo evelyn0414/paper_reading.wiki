@@ -124,4 +124,8 @@ _Han Zhang, Songlin Wang, Kang Zhang, Zhiling Tang, Yunjiang Jiang, Yun Xiao, We
 **Modeling Dwell Time Engagement on Visual Multimedia**
 
 _Hemank Lamba, Neil Shah_
-* 建模多媒体内容的engagement
+* 背景：近年来，以图像和图像形式的多媒体内容有巨大的增长。停留时间(dwell time)可以用来表示观众对内容的engagement，用于推荐系统，但存在购买虚假观看次数的情况。
+* 根据观众的停留时间建模多媒体内容的engagement，分为行为建模和异常检测两个部分
+  * 个体建模：提出了一个简洁、可解释的参数模型，对循环/非循环的媒体内容、观众这三种engagement的分布进行建模。
+  * 聚合建模：利用 Copula 来保存多变量依赖结构并模拟参数的联合分布。
+  * 证明提出的聚合模型可用于发现异常engagement行为。实验表明，能够针对模拟攻击实现稳健的异常检测，并能检测真实数据上的异常engagement行为，可以对应到虚假参与或者极端攻击性内容。
