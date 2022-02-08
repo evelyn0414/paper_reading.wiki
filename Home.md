@@ -129,3 +129,14 @@ _Hemank Lamba, Neil Shah_
   * 个体建模：提出了一个简洁、可解释的参数模型，对循环/非循环的媒体内容、观众这三种engagement的分布进行建模。
   * 聚合建模：利用 Copula 来保存多变量依赖结构并模拟参数的联合分布。
   * 证明提出的聚合模型可用于发现异常engagement行为。实验表明，能够针对模拟攻击实现稳健的异常检测，并能检测真实数据上的异常engagement行为，可以对应到虚假参与或者极端攻击性内容。
+
+## 2022-02-08
+**Diamond-Miner: Comprehensive Discovery of the Internet’s Topology Diamonds**
+
+_Kevin Vermeulen, Justin P. Rohrer, Robert Beverly, Olivier Fourmaux Timur Friedman_
+* 目前技术由于高负载和时间问题，很难在因特网规模下给出准确完整的负载平衡路径，常用的single path traceroute和multipath traceroute都存在不足
+* 提出了Diamond-Miner方法，可以在Internet规模下画出完整可靠的拓扑结构，应用在IPv4网络中获得的连接数量比其他已有Internet map多出64%
+* 采取round based algorithm:
+  * Input: 前一round得到的拓扑
+  * Output: 每个TTL所需要的额外的packet数量
+* 评估结果发现D-Miner相比传统multipath方法可以大幅度节约时间，并且能有效确保准确率和完整度
