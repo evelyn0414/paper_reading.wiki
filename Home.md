@@ -136,7 +136,7 @@ _Hemank Lamba, Neil Shah_
 _Kevin Vermeulen, Justin P. Rohrer, Robert Beverly, Olivier Fourmaux Timur Friedman_
 * 目前技术由于高负载和时间问题，很难在因特网规模下给出准确完整的负载平衡路径，常用的single path traceroute和multipath traceroute都存在不足
 * 提出了Diamond-Miner方法，可以在Internet规模下画出完整可靠的拓扑结构，应用在IPv4网络中获得的连接数量比其他已有Internet map多出64%
-* 采取round based algorithm:
+* 采取round based algorithm, 同时处理所有的节点状态:
   * Input: 前一round得到的拓扑
   * Output: 每个TTL所需要的额外的packet数量
 * 评估结果发现D-Miner相比传统multipath方法可以大幅度节约时间，并且能有效确保准确率和完整度
