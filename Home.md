@@ -140,3 +140,14 @@ _Kevin Vermeulen, Justin P. Rohrer, Robert Beverly, Olivier Fourmaux Timur Fried
   * Input: 前一round得到的拓扑
   * Output: 每个TTL所需要的额外的packet数量
 * 评估结果发现D-Miner相比传统multipath方法可以大幅度节约时间，并且能有效确保准确率和完整度
+
+## 2022-02-13
+**Oblique: Accelerating Page Loads Using Symbolic Execution**
+
+_Ronny Ko, James Mickens, Blake Loring, Ravi Netravali_
+* 页面加载时间决定了用户的上网体验，并且这一时间主要由网络传输延迟决定
+* 目前大部分网络流量来自移动用户，这些网络流量有大部分仍然是 3G/4G，并且 5G 也会有时候有较高延迟；并且90%以上的应用层协议是HTTPS，在加速加载的同时需要考虑安全问题
+* 现有的 RDR 方法可能会泄露用户信息；现有的 Vroom 方法难以外包给第三方，因为需要分析大量的数据，同样存在泄露信息的隐患。
+* 提出了Oblique加速器，通过离线的、符号化的页面加载，提前解析出所需要的url，来加速用户方的页面加载。
+* Oblique加速器首先具体化且符号化地加载页面，遍历尽可能多的用户参数，根据参数生成constraint tree，其中的非叶节点就是每个用户参数（，边为这些参数满足的条件，叶子节点为所需要的url。这棵树会由内容提供商嵌入html中，传输给用户。用户在解析html前，用户只需要用自己的参数从这棵树的根走到叶节点即可得到他所需要prefetch的url，进行prefetch。
+* 通过SpeedUp Index和Prefetch Hit Rate评估三种加速器，发现Oblique相比RDR有更好的加速效果，以及更高的prefetch hit rate
