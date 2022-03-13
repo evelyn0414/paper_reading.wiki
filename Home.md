@@ -163,3 +163,14 @@ _Yiran Zhang, Yifan Liu, Qingkai Meng, Fengyuan Ren_
   * 实验设置了一个受害者场景，证明TCD可以准确地检测拥塞和不确定状态，从而使受害流受益
   * 将TCD与拥塞控制办法结合:拥塞的流量应该大幅降低其速率，因为它们是拥塞的真正原因; 仅通过未确定端口的流量（即未确定流量）应进行温和的速率调整。首先在受害者流场景中使用TCD评估DCQCN，DCQCN加TCD比DCQCN获得更好的平均FCT；后在现实负载中，带有TCD的DCQCN也实现了更好的FCT slowdown
   * 案例研究表明，现有的拥塞控制算法通过与TCD相结合可以获得更好的性能，证实了准确的拥塞检测对于拥塞控制具有重要意义
+
+
+## 2022-03-14
+**Adaptive Transfer Learning on Graph Neural Networks**
+
+_Xueting Han, Zhenhuan Huang, Bang An, Jing Bai_
+* 提出了一个新的用于GNN迁移学习的范式，可以在调参阶段自适应地选择辅助任务，并将其与目标任务相结合，最终达到提高graph表现的结果：
+  * 设计Generic Auxiliary Loss Transfer Learning Framework，将预训练时辅助任务的损失值也算入到调参操作当中，解决了GNN自监督学习中预处理和调参阶段得到的结果差异较大的问题
+  * 设计Adaptive Auxiliary Loss Weighting using Task Similarity，用任务损失梯度的余弦相似度作为评判辅助任务和目标任务相关性的依据，利用元学习，训练出了weighting model用于给任务设置参数
+* 在从头学习和预训练两种模式下分别用大量数据进行了实验，证明提出的AUX-TS在两种模式下均可行
+* 通过一系列分析证明了AUX-TS比其他baseline对于GNN而言更有效
