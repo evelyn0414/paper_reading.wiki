@@ -174,3 +174,13 @@ _Xueting Han, Zhenhuan Huang, Bang An, Jing Bai_
   * 设计Adaptive Auxiliary Loss Weighting using Task Similarity，用任务损失梯度的余弦相似度作为评判辅助任务和目标任务相关性的依据，利用元学习，训练出了weighting model用于给任务设置参数
 * 在从头学习和预训练两种模式下分别用大量数据进行了实验，证明提出的AUX-TS在两种模式下均可行
 * 通过一系列分析证明了AUX-TS比其他baseline对于GNN而言更有效
+
+## 2022-03-22
+**Prism: Proxies without the Pain**
+
+_Yutaro Hayakawa, LINE Corporation; Michio Honda, University of Edinburgh; Douglas Santry, Apple Inc.; Lars Eggert, NetApp_
+* 提出了一个新的后端存储服务器的架构，解决了传统存储服务器架构的前端服务器的CPU和带宽瓶颈问题：
+  * 传统的存储服务器架构是由一个服务器担任前端，所有数据经过该前端转发给用户，这使得前端服务器的负载较大，既需要对数据进行加密（CPU），又需要占用带宽。本文则利用前端仅处理用户请求，随后将TCP连接迁移到对应的后端服务器上，让后端服务器直接与用户交互，有效利用后端的CPU及带宽。
+  * 本文利用Linux的新特性以及TCP Handoff协议，设计了2-phase TCP Handoff，解决了原有的迁移协议中的问题。具体来说，需要先对交换机进行阻塞，防止任何数据转发；等待TCP迁移完毕后，重新让交换机开始转发。
+  * 同时还利用可编程的交换机，设计了运行在服务器上的软件栈，来实现Prism的功能。
+* 实验：搭建了传统的前端服务器架构与Prism做对比，结果显示Prism的CPU总利用率和总带宽远高于传统架构，前端服务器不再是瓶颈，后端服务器的CPU和带宽得到充分利用。
