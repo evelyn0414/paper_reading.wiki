@@ -184,3 +184,13 @@ _Yutaro Hayakawa, LINE Corporation; Michio Honda, University of Edinburgh; Dougl
   * 本文利用Linux的新特性以及TCP Handoff协议，设计了2-phase TCP Handoff，解决了原有的迁移协议中的问题。具体来说，需要先对交换机进行阻塞，防止任何数据转发；等待TCP迁移完毕后，重新让交换机开始转发。
   * 同时还利用可编程的交换机，设计了运行在服务器上的软件栈，来实现Prism的功能。
 * 实验：搭建了传统的前端服务器架构与Prism做对比，结果显示Prism的CPU总利用率和总带宽远高于传统架构，前端服务器不再是瓶颈，后端服务器的CPU和带宽得到充分利用。
+
+## 2022-03-27
+**The echo chamber effect on social media**
+
+_Matteo Cinelli, Gianmarco De Francisci Morales, Alessandro Galeazzi, Walter Quattrociocchi, Michele Starninib_
+* 探讨不同社交平台上信息的极化程度以及“回声室”形成与否
+  * 根据用户发布/赞的内容的得分平均得到一个用户对于某个话题的倾向程度；通过直接（如关注，点赞）或间接（如在同一个内容下评论）的社交关系构建拓扑图表示社交网络上的关系结构
+  * 通过计算某个用户的倾向和邻居节点的平均倾向，可以得到社交平台上相似观点人群的剧集程度
+  * 利用经典流行病传播模型SIR，可以探究种子节点（最初传播者）对于被传播的人群是否有影响，即是否有回声室效应
+* 结论：不同内容曝光算法会导致不同社交媒体上内容消费的差异，不同平台在网络结构中的同质模式和向志趣相投的用户传播信息的偏差方面存在显着差异
