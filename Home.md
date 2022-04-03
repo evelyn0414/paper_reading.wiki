@@ -194,3 +194,16 @@ _Matteo Cinelli, Gianmarco De Francisci Morales, Alessandro Galeazzi, Walter Qua
   * 通过计算某个用户的倾向和邻居节点的平均倾向，可以得到社交平台上相似观点人群的剧集程度
   * 利用经典流行病传播模型SIR，可以探究种子节点（最初传播者）对于被传播的人群是否有影响，即是否有回声室效应
 * 结论：不同内容曝光算法会导致不同社交媒体上内容消费的差异，不同平台在网络结构中的同质模式和向志趣相投的用户传播信息的偏差方面存在显着差异
+
+## 2022-03-27
+**Global evidence of expressed sentiment alterations during the COVID-19 pandemic**
+
+_Jianghao Wang, Yichun Fan, Juan Palacios, Yuchen Chai, Nicolas Guetta-Jeanrenaud, Nick Obradovich, Chenghu Zhou & Siqi Zheng_
+* 测量COVID-19疫情和相关政策干预对人们情绪的影响
+  * 数据集：使用 100 多个国家/地区的 6.54 亿个带位置标记的推文（Twitter和Weibo），覆盖 74% 的世界人口
+  * 用多语言BERT模型 + 逻辑回归分类器来计算情绪指数，设计了两个指标：情绪下降和恢复半衰期。
+  * 另外两个分析方法：断点回归设计（regression discontinuity design，RDD），合成控制方法（Synthetic Control Method，SCM）
+* 结论：
+  * 疫情在全球都导致情绪出现急剧下降，随后出现不对称、缓慢的复苏，国家之间差异很大。
+  * 探讨了各国情绪变化与疫情严重程度、治理、文化之间的关系：确诊病例越多的国家情绪下降幅度越大，治理效率指数高的国家恢复更快，文化松散的国家情绪下降更多。
+  * 研究了封锁的影响，运用SCM方法，平均而言，封锁政策之后会出现一个小的积极情绪变化。
