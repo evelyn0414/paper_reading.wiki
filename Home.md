@@ -166,6 +166,7 @@ _Yiran Zhang, Yifan Liu, Qingkai Meng, Fengyuan Ren_
 
 ## 2022-03-06
 **Identifying Coordinated Accounts on Social Media through Hidden Influence and Group Behaviours**
+
 _Karishma Sharma, zhou Zhang, Emilio Ferrara, Yan Liu_
 * 提出一种技术，可以直接根据用户在社交媒体上的活动推断出他们的集体行为进而检测协作账户
 * 这种方法独立于语言、元数据或平台特定特征，因此可以跨平台和语言或虚假信息活动起源的国家/地区进行推广。 
@@ -217,6 +218,7 @@ _Jianghao Wang, Yichun Fan, Juan Palacios, Yuchen Chai, Nicolas Guetta-Jeanrenau
 
 ## 2022-04-10
 **FedFast: Going Beyond Average for Faster Training of Federated Recommender Systems**
+
 _Khalil Muhammad, Qinqin Wang, Diarmuid O‘Reilly-Morgan, Elias Tragos, Barry Smyth,Neil Hurley, James Geraci, Aonghus Lawlor_
 * 提出FedFast，一种使用深度神经网络和联邦学习进行准确分布式推荐的方法
   * ActvSAMP：新的采样策略，先将用户分组再从每组中均匀采样
