@@ -164,6 +164,13 @@ _Yiran Zhang, Yifan Liu, Qingkai Meng, Fengyuan Ren_
   * 将TCD与拥塞控制办法结合:拥塞的流量应该大幅降低其速率，因为它们是拥塞的真正原因; 仅通过未确定端口的流量（即未确定流量）应进行温和的速率调整。首先在受害者流场景中使用TCD评估DCQCN，DCQCN加TCD比DCQCN获得更好的平均FCT；后在现实负载中，带有TCD的DCQCN也实现了更好的FCT slowdown
   * 案例研究表明，现有的拥塞控制算法通过与TCD相结合可以获得更好的性能，证实了准确的拥塞检测对于拥塞控制具有重要意义
 
+## 2022-03-06
+**Identifying Coordinated Accounts on Social Media through Hidden Influence and Group Behaviours**
+_Karishma Sharma, zhou Zhang, Emilio Ferrara, Yan Liu_
+* 提出一种技术，可以直接根据用户在社交媒体上的活动推断出他们的集体行为进而检测协作账户
+* 这种方法独立于语言、元数据或平台特定特征，因此可以跨平台和语言或虚假信息活动起源的国家/地区进行推广。 
+* 该模型的上述特征也可以很容易地融入到其他模型中。
+* 通过对俄罗斯干扰和COVID-19数据集的分析，调查了已识别的协调账户的行为，发现协调账户之间的影响更高，并且随着时间的推移，协调账户彼此之间的影响下降得更快。
 
 ## 2022-03-14
 **Adaptive Transfer Learning on Graph Neural Networks**
@@ -195,7 +202,7 @@ _Matteo Cinelli, Gianmarco De Francisci Morales, Alessandro Galeazzi, Walter Qua
   * 利用经典流行病传播模型SIR，可以探究种子节点（最初传播者）对于被传播的人群是否有影响，即是否有回声室效应
 * 结论：不同内容曝光算法会导致不同社交媒体上内容消费的差异，不同平台在网络结构中的同质模式和向志趣相投的用户传播信息的偏差方面存在显着差异
 
-## 2022-03-27
+## 2022-04-03
 **Global evidence of expressed sentiment alterations during the COVID-19 pandemic**
 
 _Jianghao Wang, Yichun Fan, Juan Palacios, Yuchen Chai, Nicolas Guetta-Jeanrenaud, Nick Obradovich, Chenghu Zhou & Siqi Zheng_
@@ -207,3 +214,15 @@ _Jianghao Wang, Yichun Fan, Juan Palacios, Yuchen Chai, Nicolas Guetta-Jeanrenau
   * 疫情在全球都导致情绪出现急剧下降，随后出现不对称、缓慢的复苏，国家之间差异很大。
   * 探讨了各国情绪变化与疫情严重程度、治理、文化之间的关系：确诊病例越多的国家情绪下降幅度越大，治理效率指数高的国家恢复更快，文化松散的国家情绪下降更多。
   * 研究了封锁的影响，运用SCM方法，平均而言，封锁政策之后会出现一个小的积极情绪变化。
+
+## 2022-04-10
+**FedFast: Going Beyond Average for Faster Training of Federated Recommender Systems**
+_Khalil Muhammad, Qinqin Wang, Diarmuid O‘Reilly-Morgan, Elias Tragos, Barry Smyth,Neil Hurley, James Geraci, Aonghus Lawlor_
+* 提出FedFast，一种使用深度神经网络和联邦学习进行准确分布式推荐的方法
+  * ActvSAMP：新的采样策略，先将用户分组再从每组中均匀采样
+  * ActvAGG：新的聚合策略，更新分组并用每组的代表更新同组的用户的嵌入向量
+* 通过利用用户meta data的相似性，显著提高了训练联邦推荐模型所需的收敛速度
+* 使用四个真实世界的数据集针对标准的集中式和联邦学习基线评估FedFast
+  * FedFast在收敛速度和准确性方面优于联邦学习基线
+  * 能够获得与集中训练模型相似的推荐性能，并且在大多数情况下与BPR相当。
+
