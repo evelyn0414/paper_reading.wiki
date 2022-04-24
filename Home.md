@@ -228,3 +228,17 @@ _Khalil Muhammad, Qinqin Wang, Diarmuid O‘Reilly-Morgan, Elias Tragos, Barry S
   * FedFast在收敛速度和准确性方面优于联邦学习基线
   * 能够获得与集中训练模型相似的推荐性能，并且在大多数情况下与BPR相当。
 
+## 2022-04-24
+** Performance-Adaptive Sampling Strategy Towards Fast and Accurate Graph Neural Networks **
+
+_Minji Yoon, Théophile Gervet, Baoxu Shi, Sufeng Niu, Qi He, Jaewon Yang_
+* 由于现实世界图网络比较庞大，无法对每个节点的所有邻居节点都计算隐藏层向量
+* 提出PASS：一种可学习的图卷积网络采样方法。
+  * 以往的采样策略主要是针对采样出来的邻居节点的方差来做学习，未考虑实际任务的准确率。
+  * 相比于以往的采样策略，这个策略的参数更新是利用任务的Performance，像一般的监督学习那样对参数来做梯度下降。这就可以使得采样策略直接与模型的学习情况相挂钩。
+* 文章给出了这种算法计算梯度的数学公式及证明，并且直观上分析了某个邻居的采样概率会增大的原因。
+* 使用七个公开的数据集和两个领英提供的数据集，以若干个以往论文中的采样器作为baselines，评估了PASS的有效性、鲁棒性及复杂度。
+  * 在所有数据集上，准确率均超过了所有其他的采样器
+  * 在添加噪音的情况下，PASS的准确率没有明显下降，而其他采样器的准确率明显下降
+  * 与不做采样的注意力机制GAT相比，PASS的耗时大大小于GAT
+
