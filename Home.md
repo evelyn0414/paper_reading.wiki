@@ -228,8 +228,22 @@ _Khalil Muhammad, Qinqin Wang, Diarmuid O‘Reilly-Morgan, Elias Tragos, Barry S
   * FedFast在收敛速度和准确性方面优于联邦学习基线
   * 能够获得与集中训练模型相似的推荐性能，并且在大多数情况下与BPR相当。
 
+## 2022-04-17
+**Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the United States**
+
+_US COVID-19 Forecast Hub_
+* 团队收集了90+新冠预测模型以及他们的预测数据，并且选取其中的28个构建了集合模型
+* 本篇paper聚焦于死亡人数预测，设置一个基本模型COVIDhub-baseline, 测试了集合模型和其他独立模型的表现：
+  * 每个模型在不同时间段内的表现不同，集合模型的在全时段内的表现均在前50%
+  * 通过对每周预测结果观察，集合模型除却1 week horizon中有3周低于baseline，其余周数均优于baseline和独立模型的预测均值
+  * 在不同的疫情浪潮中，集合模型的表现有好有坏
+  * 基于不同地区的预测结果分析中，只有集合模型在所有地区的表现都优于baseline
+  * horizon时期越长，模型表现越差
+* 总体上集合模型表现优异，但是仍存在部分问题，团队认为未来预测中还是需要使用多模型研究
+
+
 ## 2022-04-24
-** Performance-Adaptive Sampling Strategy Towards Fast and Accurate Graph Neural Networks **
+**Performance-Adaptive Sampling Strategy Towards Fast and Accurate Graph Neural Networks**
 
 _Minji Yoon, Théophile Gervet, Baoxu Shi, Sufeng Niu, Qi He, Jaewon Yang_
 * 由于现实世界图网络比较庞大，无法对每个节点的所有邻居节点都计算隐藏层向量
