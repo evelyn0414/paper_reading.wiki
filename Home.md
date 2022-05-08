@@ -258,7 +258,7 @@ _Minji Yoon, Théophile Gervet, Baoxu Shi, Sufeng Niu, Qi He, Jaewon Yang_
   * 与不做采样的注意力机制GAT相比，PASS的耗时大大小于GAT
 
 ## 2022-05-08
-**One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**
+**One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**　<br>
 _Milan Stute, David Kreitschmann, Matthias Hollick_
 * 通过逆向工程找到AWDL的实现原理。
 * 进行实验测试AWDL各流程的性能，包括Master election, sync performance和channel activity。
