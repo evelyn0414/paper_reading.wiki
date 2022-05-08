@@ -1,5 +1,6 @@
 # Welcome to the paper reading notes!
 
+
 ## 2021-10-14
 **Postmortem memory of public figures in news and social media**
 
@@ -255,4 +256,12 @@ _Minji Yoon, Théophile Gervet, Baoxu Shi, Sufeng Niu, Qi He, Jaewon Yang_
   * 在所有数据集上，准确率均超过了所有其他的采样器
   * 在添加噪音的情况下，PASS的准确率没有明显下降，而其他采样器的准确率明显下降
   * 与不做采样的注意力机制GAT相比，PASS的耗时大大小于GAT
+
+## 2022-05-08
+**One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**
+_Milan Stute, David Kreitschmann, Matthias Hollick_
+* 通过逆向工程找到AWDL的实现原理。
+* 进行实验测试AWDL各流程的性能，包括Master election, sync performance和channel activity。
+* 基于实验，分析AWDL实现的各项性能指标，指出其在安全性上的不足。
+* 发布面向AWDL的Wireshark dissector。
 
