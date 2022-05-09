@@ -257,6 +257,21 @@ _Minji Yoon, Théophile Gervet, Baoxu Shi, Sufeng Niu, Qi He, Jaewon Yang_
   * 在添加噪音的情况下，PASS的准确率没有明显下降，而其他采样器的准确率明显下降
   * 与不做采样的注意力机制GAT相比，PASS的耗时大大小于GAT
 
+## 2022-05-01
+**TIPRDC: Task-Independent Privacy-Respecting Data Crowdsourcing Framework for Deep Learning with Anonymized Intermediate Representations**
+
+_Ang Li, Yixiao Duan, Huanrui Yang, Yiran Chen, Jianlei Yang_
+* 深度学习的成功很大一部分来源于庞大的训练数据集，而近年大众来对隐私的关注和顾虑阻碍了数据集的生成和使用
+* 作者意在提出一种可以在本地运行的特征提取器，将原始数据提取成中间表示，既让攻击者无法还原出原本数据，又尽可能的保留原始数据的信息
+* 提出TIPRDC
+  * PAT算法模拟隐私攻击者和防御者之间的博弈，从而优化特征提取器 强迫它必须隐藏隐私u
+  * 用MAXMI来最大化信息不丢失，采用了Jensen Shannon的办法来度量互信息的下界
+  * lamda的值表示对隐私的保护程度，发现0.9是较好的权衡保护隐私和保留信息的lamda值
+* 在图像数据集CelebA，LFW和文本数据集DIAL上实验
+  * 相比于基线方法，在保护隐私的同时，TIPRDC在分类学习的准确率也很高
+  * TIPRDC也有高的可移植性，在一个数据集上训练，对另个数据集也同样有效
+
+
 ## 2022-05-08
 **One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**　<br>
 _Milan Stute, David Kreitschmann, Matthias Hollick_
